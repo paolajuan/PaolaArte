@@ -177,6 +177,26 @@ h1 em, h2 em { font-style: italic; color: var(--terracotta); }
 .classes .class-list { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin-inline: auto; }
 .classes .class-foot { justify-content: flex-start; }
 
+/* mi camino */
+.journey { border-top: 1px solid var(--line); }
+.chapter {
+  display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
+  max-width: 1100px; margin: 0 auto 1.6rem; padding: clamp(1.4rem, 3vw, 2.4rem);
+  border-radius: var(--radius); background: #fff; border: 1px solid var(--line);
+}
+.chapter-alt { background: var(--paper-2); border-color: transparent; }
+.chapter-alt .chapter-text { order: 2; }
+.chapter-text h3 { font-size: 1.7rem; margin-bottom: 0.8rem; }
+.chapter-text p { color: #4A423C; margin: 0; }
+.stories { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+.stories img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 10px; box-shadow: 0 14px 30px -20px rgba(46, 41, 37, 0.55); }
+.link-ig { display: inline-block; margin-top: 1rem; color: var(--terracotta); font-weight: 700; }
+@media (max-width: 860px) {
+  .chapter { grid-template-columns: 1fr; }
+  .chapter-alt .chapter-text { order: 0; }
+  .stories { gap: 0.5rem; }
+}
+
 /* clases */
 .classes { border-top: 1px solid var(--line); }
 .classes-intro { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; margin-bottom: 2.6rem; }
