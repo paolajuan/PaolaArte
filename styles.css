@@ -177,6 +177,9 @@ h1 em, h2 em { font-style: italic; color: var(--terracotta); }
 .classes .class-list { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin-inline: auto; }
 .classes .class-foot { justify-content: flex-start; }
 
+.encargo { display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+.encargo-txt { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--terracotta); }
+
 /* mi camino */
 .journey { border-top: 1px solid var(--line); }
 .chapter {
