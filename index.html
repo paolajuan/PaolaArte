@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <header class="topbar">
@@ -65,24 +65,22 @@
         <button class="filter is-active" data-filter="todas" aria-pressed="true">Todas</button>
         <button class="filter" data-filter="mujeres" aria-pressed="false">Mujeres y niñas</button>
         <button class="filter" data-filter="cotidiano" aria-pressed="false">Lo cotidiano</button>
-        <button class="filter" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>
-        <button class="filter" data-filter="disponibles" aria-pressed="false">Disponibles</button>
-      </div>
+        <button class="filter" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>      </div>
 
       <!-- Cada obra: data-title / data-size / data-price / data-status ("disponible" | "vendida") -->
       <ul class="gallery" id="gallery">
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Mirada lila" data-size="21 × 30 cm" data-price="$ 35.000"><img src="img/obra-26.webp" alt="Retrato de una mujer en tonos lilas y rosados" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Mirada lila" data-size="21 × 30 cm" data-price="$ 50.000"><img src="img/obra-26.webp" alt="Retrato de una mujer en tonos lilas y rosados" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="cotidiano" data-status="disponible" data-title="Tres tazas" data-size="15 × 21 cm" data-price="$ 25.000"><img src="img/obra-28.webp" alt="Tres tazas apiladas sobre fondo turquesa" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Ramo de verano" data-size="21 × 30 cm" data-price="$ 35.000"><img src="img/obra-32.webp" alt="Ramo de flores de colores en un florero a rayas" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Globo rojo" data-size="15 × 21 cm" data-price="$ 25.000"><img src="img/obra-24.webp" alt="Niña de vestido rosa con un globo rojo" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Soñar despierta" data-size="21 × 30 cm" data-price="$ 35.000"><img src="img/obra-27.webp" alt="Perfil de mujer con los ojos cerrados y estrellas en el cabello" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="cotidiano" data-status="disponible" data-title="Café de la tarde" data-size="10 × 15 cm" data-price="$ 15.000"><img src="img/obra-31.webp" alt="Taza de café humeante" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Monte" data-size="21 × 30 cm" data-price="$ 35.000"><img src="img/obra-35.webp" alt="Hojas y vegetación en verdes y azules" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Abrazo" data-size="15 × 21 cm" data-price="$ 25.000"><img src="img/obra-23.webp" alt="Figura femenina en rojo junto a una niña, con paspartú rojo" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Flores en el pelo" data-size="21 × 30 cm" data-price="$ 35.000"><img src="img/obra-33.webp" alt="Retrato de mujer de cabello rosado con flores" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="cotidiano" data-status="vendida" data-title="Tazas apiladas" data-size="15 × 21 cm" data-price=""><img src="img/obra-29.webp" alt="Dos tazas apiladas en tonos celestes" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="naturaleza" data-status="vendida" data-title="Agua" data-size="13 × 18 cm" data-price=""><img src="img/obra-25.webp" alt="Acuarela abstracta en azules intensos" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Libre" data-size="15 × 21 cm" data-price="$ 25.000"><img src="img/obra-30.webp" alt="Figura de espaldas con los brazos abiertos, en rosas y amarillos" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Ramo de verano" data-size="15 × 21 cm" data-price="$ 35.000"><img src="img/obra-32.webp" alt="Ramo de flores de colores en un florero a rayas" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Globo rojo" data-size="20 × 30 cm" data-price="$ 25.000"><img src="img/obra-24.webp" alt="Niña de vestido rosa con un globo rojo" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Soñar despierta" data-size="21 × 30 cm" data-price="$ 50.000"><img src="img/obra-27.webp" alt="Perfil de mujer con los ojos cerrados y estrellas en el cabello" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="cotidiano" data-status="disponible" data-title="Café de la tarde" data-size="13 × 18 cm" data-price="$ 25.000"><img src="img/obra-31.webp" alt="Taza de café humeante" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Monte" data-size="21 × 30 cm" data-price="$ 50.000"><img src="img/obra-35.webp" alt="Hojas y vegetación en verdes y azules" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Abrazo" data-size="15 × 21 cm" data-price="$ 35.000"><img src="img/obra-23.webp" alt="Figura femenina en rojo junto a una niña, con paspartú rojo" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Flores en el pelo" data-size="25 × 25 cm" data-price="$ 45.000"><img src="img/obra-33.webp" alt="Retrato de mujer de cabello rosado con flores" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="cotidiano" data-status="disponible" data-title="Tazas apiladas" data-size="18 × 24 cm" data-price="$ 45.000"><img src="img/obra-29.webp" alt="Dos tazas apiladas en tonos celestes" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Agua" data-size="13 × 18 cm" data-price="$ 25.000"><img src="img/obra-25.webp" alt="Acuarela abstracta en azules intensos" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Libre" data-size="18 × 24 cm" data-price="$ 45.000"><img src="img/obra-30.webp" alt="Figura de espaldas con los brazos abiertos, en rosas y amarillos" loading="lazy" width="720" height="1120"></li>
       </ul>
 
       <div class="buy-note">
@@ -103,14 +101,39 @@
       <div class="section-head">
         <p class="eyebrow">Tienda</p>
         <h2>Para regalar <em>(o regalarte)</em></h2>
-        <p class="section-lead">Tazas, calendarios y señaladores con mis acuarelas, en ediciones limitadas. Mis láminas originales están en <a href="#obra">Obra</a>.</p>
+        <p class="section-lead">Tazas, mates, libretas, calendarios y señaladores con mis acuarelas. Mis láminas originales están en <a href="#obra">Obra</a>.</p>
       </div>
+
+      <h3 class="shop-group">Tazas</h3>
+      <ul class="products products-wide">
+        <li class="product" data-title="Taza" data-price="$ 12.000"><img src="img/tienda/taza-1.webp" alt="Taza blanca con la frase “Mis ideas están nubladas” y una ilustración en línea" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Taza" data-price="$ 12.000"><img src="img/tienda/taza-2.webp" alt="Taza blanca con pajaritos en acuarela que salen de la cabeza de una niña" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Taza" data-price="$ 12.000"><img src="img/tienda/taza-3.webp" alt="Taza blanca con franja de acuarela al amanecer y una ilustración en línea" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Taza" data-price="$ 12.000"><img src="img/tienda/taza-4.webp" alt="Taza blanca con la frase “Pensar juntos” sobre una nube de acuarela" loading="lazy" width="900" height="600"></li>
+      </ul>
+
+      <h3 class="shop-group">Mates</h3>
+      <ul class="products products-wide">
+        <li class="product" data-title="Mate" data-price="$ 12.000" data-note="Cerámica con mis acuarelas"><img src="img/tienda/mate-1.webp" alt="Dos mates de cerámica con flores rosas y amarillas" loading="lazy" width="900" height="675"><span class="tag tag-new">Nuevo</span></li>
+        <li class="product" data-title="Mate" data-price="$ 12.000" data-note="Cerámica con mis acuarelas"><img src="img/tienda/mate-2.webp" alt="Mate de cerámica con flores lilas" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Mate" data-price="$ 12.000" data-note="Cerámica con mis acuarelas"><img src="img/tienda/mate-3.webp" alt="Mate de cerámica con rayas verdes y azules y flores amarillas" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Mate" data-price="$ 12.000" data-note="Cerámica con mis acuarelas"><img src="img/tienda/mate-4.webp" alt="Mate de cerámica con tulipán amarillo y flores" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Mate" data-price="$ 12.000" data-note="Cerámica con mis acuarelas"><img src="img/tienda/mate-5.webp" alt="Mate de cerámica con flores azules" loading="lazy" width="900" height="600"></li>
+      </ul>
+
+      <h3 class="shop-group">Libretas</h3>
+      <ul class="products products-wide">
+        <li class="product" data-title="Libreta" data-price="desde $ 8.000" data-note="Tamaño A6 $ 8.000 · A5 $ 12.000" data-msg="Hola Paola, quiero comprar una libreta. ¿Qué diseños y tamaños tenés?"><img src="img/tienda/libreta-1.webp" alt="Cuatro libretas con tapas de acuarela: flores, niña con globo y rostro" loading="lazy" width="900" height="600"><span class="tag tag-new">Nuevo</span></li>
+        <li class="product" data-title="Libreta" data-price="desde $ 8.000" data-note="Tamaño A6 $ 8.000 · A5 $ 12.000" data-msg="Hola Paola, quiero comprar una libreta. ¿Qué diseños y tamaños tenés?"><img src="img/tienda/libreta-2.webp" alt="Cuatro libretas con tapas de flores y hojas en acuarela" loading="lazy" width="900" height="600"></li>
+        <li class="product" data-title="Libreta" data-price="desde $ 8.000" data-note="Tamaño A6 $ 8.000 · A5 $ 12.000" data-msg="Hola Paola, quiero comprar una libreta. ¿Qué diseños y tamaños tenés?"><img src="img/tienda/libreta-3.webp" alt="Libreta turquesa con hojas en acuarela" loading="lazy" width="900" height="600"></li>
+      </ul>
+
+      <h3 class="shop-group">Calendario 2027 y señaladores</h3>
       <ul class="products">
-        <li class="product" data-title="Taza Rostros" data-price="$ 12.000"><img src="img/tienda/taza-rostros.webp" alt="Taza de cerámica con una acuarela de rostros" loading="lazy" width="640" height="800"><span class="tag">Edición limitada</span></li>
-        <li class="product" data-title="Taza Flores" data-price="$ 12.000"><img src="img/tienda/taza-flores.webp" alt="Taza de cerámica con una acuarela de flores" loading="lazy" width="640" height="800"></li>
-        <li class="product" data-title="Taza Azul" data-price="$ 12.000"><img src="img/tienda/taza-azul.webp" alt="Taza de cerámica con un retrato en azules" loading="lazy" width="640" height="800"></li>
-        <li class="product" data-title="Taza serie Pensar" data-price="$ 12.000" data-note="Por pedido, personalizable"><img src="img/tienda/taza-pensar.webp" alt="Taza blanca de la serie Pensar con ilustración en línea" loading="lazy" width="640" height="800"><span class="tag">Personalizable</span></li>
-        <li class="product" data-title="Calendario 2026" data-price="$ 9.000" data-note="Papel ilustración 240 g"><img src="img/tienda/calendario-2026.webp" alt="Calendario 2026 ilustrado con una acuarela" loading="lazy" width="640" height="800"><span class="tag tag-new">Nuevo</span></li>
+        <li class="product" data-title="Calendario 2027" data-price="$ 9.000" data-note="Papel ilustración 240 g"><img src="img/tienda/calendario-2027-1.webp" alt="Calendario 2027 con acuarela en rosas" loading="lazy" width="900" height="1273"><span class="tag tag-new">Nuevo</span></li>
+        <li class="product" data-title="Calendario 2027" data-price="$ 9.000" data-note="Papel ilustración 240 g"><img src="img/tienda/calendario-2027-2.webp" alt="Calendario 2027 con pajaritos en acuarela" loading="lazy" width="900" height="1273"></li>
+        <li class="product" data-title="Calendario 2027" data-price="$ 9.000" data-note="Papel ilustración 240 g"><img src="img/tienda/calendario-2027-3.webp" alt="Calendario 2027 con limones en acuarela" loading="lazy" width="900" height="1273"></li>
+        <li class="product" data-title="Calendario 2027" data-price="$ 9.000" data-note="Papel ilustración 240 g"><img src="img/tienda/calendario-2027-4.webp" alt="Calendario 2027 con hojas y flores en acuarela" loading="lazy" width="900" height="1273"></li>
         <li class="product" data-title="Señaladores" data-price="$ 5.000" data-note="Acuarela y microfibra, originales"><img src="img/tienda/senaladores.webp" alt="Dos señaladores pintados a mano con acuarela y microfibra" loading="lazy" width="640" height="800"></li>
       </ul>
     </section>
@@ -131,21 +154,14 @@
           <h3>Acuarela para principiantes</h3>
           <p>4 encuentros para perderle el miedo al agua: manchas, mezclas, flores y un paisaje terminado para llevarte.</p>
           <ul class="class-meta"><li>En mi taller</li><li>Materiales incluidos</li><li>Cupo: 6 personas</li></ul>
-          <div class="class-foot"><span class="class-price">$ 48.000 <small>el ciclo</small></span><a class="btn btn-whatsapp btn-sm" data-wa="Hola Paola, quiero inscribirme en Acuarela para principiantes (sábados de diciembre)." href="https://wa.me/5491141575315" target="_blank" rel="noopener">Reservar lugar</a></div>
+          <div class="class-foot"><a class="btn btn-whatsapp btn-sm" data-wa="Hola Paola, quiero inscribirme en Acuarela para principiantes (sábados de diciembre)." href="https://wa.me/5491141575315" target="_blank" rel="noopener">Reservar lugar</a></div>
         </li>
         <li class="class-card">
           <p class="class-when">Martes · 18 a 19:30 h · desde el 2 de diciembre</p>
           <h3>Acuarela online</h3>
           <p>Clases en vivo por videollamada, con una lámina nueva cada semana y devolución personalizada de tus trabajos.</p>
           <ul class="class-meta"><li>Online</li><li>4 clases por mes</li><li>Cupo: 8 personas</li></ul>
-          <div class="class-foot"><span class="class-price">$ 30.000 <small>por mes</small></span><a class="btn btn-whatsapp btn-sm" data-wa="Hola Paola, quiero inscribirme en las clases de Acuarela online." href="https://wa.me/5491141575315" target="_blank" rel="noopener">Reservar lugar</a></div>
-        </li>
-        <li class="class-card">
-          <p class="class-when">Sábado 13 de diciembre · 15 a 18 h</p>
-          <h3>Taller de grabado: monocopia</h3>
-          <p>Un encuentro para descubrir el grabado, mi primer amor artístico. Te llevás tres estampas propias.</p>
-          <ul class="class-meta"><li>En mi taller</li><li>Encuentro único</li><li>Cupo: 6 personas</li></ul>
-          <div class="class-foot"><span class="class-price">$ 20.000</span><a class="btn btn-whatsapp btn-sm" data-wa="Hola Paola, quiero inscribirme en el Taller de grabado del 13 de diciembre." href="https://wa.me/5491141575315" target="_blank" rel="noopener">Reservar lugar</a></div>
+          <div class="class-foot"><a class="btn btn-whatsapp btn-sm" data-wa="Hola Paola, quiero inscribirme en las clases de Acuarela online." href="https://wa.me/5491141575315" target="_blank" rel="noopener">Reservar lugar</a></div>
         </li>
       </ul>
     </section>
@@ -172,7 +188,7 @@
     <!-- CONTACTO -->
     <section id="contacto" class="section contact">
       <h2>¿Te gustaría tener una de mis obras?</h2>
-      <p>Escribime para consultar por obras disponibles, encargos, tazas personalizadas o clases.</p>
+      <p>Escribime para consultar por obras, encargos, tazas, mates, libretas o clases.</p>
       <div class="btn-row">
         <a class="btn btn-whatsapp" data-wa="Hola Paola, me interesan tus obras." href="https://wa.me/5491141575315" target="_blank" rel="noopener">WhatsApp · 11 4157-5315</a>
         <a class="btn btn-light" href="https://www.instagram.com/paolajuan_arte/" target="_blank" rel="noopener">Instagram · @paolajuan_arte</a>
@@ -200,6 +216,6 @@
     <button class="viewer-nav viewer-next" aria-label="Obra siguiente">›</button>
   </dialog>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

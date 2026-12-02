@@ -72,7 +72,7 @@ filters.forEach((btn) => {
 
 // ---------- Productos de la tienda ----------
 document.querySelectorAll(".product").forEach((p) => {
-  const { title, price, note } = p.dataset;
+  const { title, price, note, msg } = p.dataset;
   const info = document.createElement("div");
   info.className = "product-info";
   info.innerHTML = `<h3></h3><p class="product-note"></p><div class="product-foot"><span class="work-price"></span></div>`;
@@ -83,7 +83,8 @@ document.querySelectorAll(".product").forEach((p) => {
   a.className = "btn btn-whatsapp btn-sm";
   a.textContent = "Lo quiero";
   a.target = "_blank"; a.rel = "noopener";
-  a.href = waLink(`Hola Paola, quiero comprar: ${title} (${price}).`);
+  const alt = p.querySelector("img")?.alt || "";
+  a.href = waLink(msg || `Hola Paola, quiero comprar: ${title} (${price}) — ${alt}.`);
   info.querySelector(".product-foot").appendChild(a);
   p.appendChild(info);
 });
