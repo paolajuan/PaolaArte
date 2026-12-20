@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
@@ -59,7 +59,7 @@
       <div class="section-head">
         <p class="eyebrow">Obra</p>
         <h2>Mis láminas en acuarela</h2>
-        <p class="section-lead">Cada lámina es única: la pinto a mano y la entrego enmarcada. Tocá una obra para verla en grande.</p>
+        <p class="section-lead">Cada lámina es única: la pinto a mano y la entrego enmarcada o lista para enmarcar. Tocá una obra para verla en grande.</p>
       </div>
 
       <div class="filters" role="group" aria-label="Filtrar">
@@ -68,20 +68,38 @@
         <button class="filter" data-filter="cotidiano" aria-pressed="false">Lo cotidiano</button>
         <button class="filter" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>      </div>
 
-      <!-- Cada obra: data-title / data-size / data-price / data-status ("disponible" | "vendida") -->
+      <!-- Cada obra: data-title / data-size / data-price / data-status ("disponible" | "vendida") / data-tech opcional (si falta, dice "Acuarela") -->
       <ul class="gallery" id="gallery">
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Jarra con flores" data-size="20 × 30 cm · marco 30 × 38 cm" data-price="$ 55.000"><img src="img/obra-40.webp" alt="Flores lilas, rosas y amarillas en una jarra, con paspartú bordó" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Siesta" data-size="18 × 24 cm · marco 27 × 37 cm" data-price="$ 50.000"><img src="img/obra-39.webp" alt="Mujer desnuda descansando entre grandes hojas turquesas" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Flores silvestres" data-size="15 × 20 cm · marco 18 × 22 cm" data-price="$ 35.000"><img src="img/obra-37.webp" alt="Flores rosas y rojas con tallos verdes sobre fondo blanco" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Rama de colores" data-size="13 × 18 cm · marco 15 × 21 cm" data-price="$ 30.000"><img src="img/obra-36.webp" alt="Rama con hojas en turquesas, lilas y dorados" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Flores lilas" data-size="10 × 15 cm · marco 15 × 21 cm" data-price="$ 28.000"><img src="img/obra-38.webp" alt="Tres flores lilas entre hojas verdes, con paspartú verde" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Flor rosa" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-41.webp" alt="Una flor rosa grande con hojas verdes sobre fondo gris, apoyada en un paspartú rojo" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Campo de tulipanes" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-42.webp" alt="Niña con un ramo frente a un campo de tulipanes lilas bajo un cielo naranja" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Invierno azul" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-43.webp" alt="Paisaje en azules con un árbol pequeño y manchas como nieve" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Te espero" data-size="10 × 10 cm · sin marco" data-price="$ 15.000"><img src="img/obra-44.webp" alt="Niña de vestido rosa y trenza, con la frase “te espero”, sobre paspartú verde" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Sirena" data-size="10 × 10 cm · sin marco" data-price="$ 15.000"><img src="img/obra-45.webp" alt="Sirena enroscada en círculo, en amarillos y grises, sobre paspartú verde" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Entre flores" data-size="10 × 10 cm · sin marco" data-price="$ 15.000"><img src="img/obra-46.webp" alt="Mujer de pelo largo sentada entre flores, en rosas y violetas, sobre paspartú lila" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Te abrazo azul" data-size="10 × 10 cm · sin marco" data-price="$ 15.000"><img src="img/obra-47.webp" alt="Espiral en azules y celestes con la frase “te abrazo azul”" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="disponible" data-title="Te abrazo" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-48.webp" alt="Niña abrazando el tronco de un árbol de copa verde, con la frase “te abrazo”" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Flores violetas" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-49.webp" alt="Ramo de flores violetas y amarillas con tallos verdes" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-tech="Tinta" data-title="Flor ocre" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-50.webp" alt="Flor solitaria en ocres y bordó con un trazo amarillo, en tinta" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-tech="Tinta" data-title="Trazos rojos" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-51.webp" alt="Tres flores dibujadas en línea con manchas rojas y negras, en tinta" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-tech="Tinta" data-title="Flores en rojo" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-52.webp" alt="Flores y hojas en rojos y grises con trazos de línea negra, en tinta" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="disponible" data-tech="Tinta" data-title="Dos flores" data-size="10 × 15 cm · sin marco" data-price="$ 20.000"><img src="img/obra-53.webp" alt="Dos flores en naranjas y amarillos con trazos finos, en tinta" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="mujeres" data-status="disponible" data-title="Mirada lila" data-size="21 × 30 cm" data-price="$ 50.000"><img src="img/obra-26.webp" alt="Retrato de una mujer en tonos lilas y rosados" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="cotidiano" data-status="disponible" data-title="Tres tazas" data-size="15 × 21 cm" data-price="$ 25.000"><img src="img/obra-28.webp" alt="Tres tazas apiladas sobre fondo turquesa" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="naturaleza" data-status="disponible" data-title="Ramo de verano" data-size="15 × 21 cm" data-price="$ 35.000"><img src="img/obra-32.webp" alt="Ramo de flores de colores en un florero a rayas" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="naturaleza" data-status="vendida" data-title="Ramo de verano" data-size="15 × 21 cm" data-price="$ 35.000"><img src="img/obra-32.webp" alt="Ramo de flores de colores en un florero a rayas" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="mujeres" data-status="disponible" data-title="Globo rojo" data-size="20 × 30 cm" data-price="$ 25.000"><img src="img/obra-24.webp" alt="Niña de vestido rosa con un globo rojo" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="mujeres" data-status="disponible" data-title="Soñar despierta" data-size="21 × 30 cm" data-price="$ 50.000"><img src="img/obra-27.webp" alt="Perfil de mujer con los ojos cerrados y estrellas en el cabello" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="cotidiano" data-status="disponible" data-title="Café de la tarde" data-size="13 × 18 cm" data-price="$ 25.000"><img src="img/obra-31.webp" alt="Taza de café humeante" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="naturaleza" data-status="disponible" data-title="Monte" data-size="21 × 30 cm" data-price="$ 50.000"><img src="img/obra-35.webp" alt="Hojas y vegetación en verdes y azules" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Abrazo" data-size="15 × 21 cm" data-price="$ 35.000"><img src="img/obra-23.webp" alt="Figura femenina en rojo junto a una niña, con paspartú rojo" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="vendida" data-title="Abrazo" data-size="15 × 21 cm" data-price="$ 35.000"><img src="img/obra-23.webp" alt="Figura femenina en rojo junto a una niña, con paspartú rojo" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="mujeres" data-status="disponible" data-title="Flores en el pelo" data-size="25 × 25 cm" data-price="$ 45.000"><img src="img/obra-33.webp" alt="Retrato de mujer de cabello rosado con flores" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="cotidiano" data-status="disponible" data-title="Tazas apiladas" data-size="18 × 24 cm" data-price="$ 45.000"><img src="img/obra-29.webp" alt="Dos tazas apiladas en tonos celestes" loading="lazy" width="720" height="1120"></li>
         <li class="work" data-col="naturaleza" data-status="disponible" data-title="Agua" data-size="13 × 18 cm" data-price="$ 25.000"><img src="img/obra-25.webp" alt="Acuarela abstracta en azules intensos" loading="lazy" width="720" height="1120"></li>
-        <li class="work" data-col="mujeres" data-status="disponible" data-title="Libre" data-size="18 × 24 cm" data-price="$ 45.000"><img src="img/obra-30.webp" alt="Figura de espaldas con los brazos abiertos, en rosas y amarillos" loading="lazy" width="720" height="1120"></li>
+        <li class="work" data-col="mujeres" data-status="vendida" data-title="Libre" data-size="18 × 24 cm" data-price="$ 45.000"><img src="img/obra-30.webp" alt="Figura de espaldas con los brazos abiertos, en rosas y amarillos" loading="lazy" width="720" height="1120"></li>
       </ul>
 
       <div class="buy-note">
@@ -90,7 +108,7 @@
           <ul class="how">
             <li><strong>Escribime</strong> por WhatsApp con la obra que te gustó.</li>
             <li><strong>Pagás</strong> por transferencia o Mercado Pago.</li>
-            <li><strong>Te la envío</strong> enmarcada y protegida a todo el país, o la retirás en mi taller.</li>
+            <li><strong>Te la envío</strong> bien protegida a todo el país, o la retirás en mi taller.</li>
           </ul>
         </div>
         <div class="encargo">
@@ -278,6 +296,6 @@
     <button class="viewer-nav viewer-next" aria-label="Obra siguiente">›</button>
   </dialog>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

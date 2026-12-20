@@ -30,7 +30,7 @@ works.forEach((w) => {
     </div>
     <div class="work-buy"></div>`;
   info.querySelector(".work-title").textContent = title;
-  info.querySelector(".work-meta").textContent = `Acuarela · ${size}`;
+  info.querySelector(".work-meta").textContent = `${w.dataset.tech || "Acuarela"} · ${size}`;
   const buy = info.querySelector(".work-buy");
   if (sold) {
     buy.innerHTML = `<span class="work-price is-sold">Vendida</span>`;
@@ -104,7 +104,7 @@ function show(i) {
   vImg.src = img.src;
   vImg.alt = img.alt;
   const { title, size, price, status } = w.dataset;
-  vCap.textContent = `${title} · Acuarela ${size} · ${status === "vendida" ? "Vendida" : price}`;
+  vCap.textContent = `${title} · ${w.dataset.tech || "Acuarela"} ${size} · ${status === "vendida" ? "Vendida" : price}`;
 }
 
 works.forEach((w) => {
